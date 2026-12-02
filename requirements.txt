@@ -1,0 +1,14 @@
+numpy
+pandas
+scikit-learn
+torch
+joblib
+matplotlib
+seaborn
+scipy
+sparse-dot-topn
+requests
+datasets
+tqdm
+nbformat
+ipython

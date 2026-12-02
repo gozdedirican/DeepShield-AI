@@ -1,0 +1,22 @@
+[
+    {
+        "Model": "TF-IDF + Logistic Regression",
+        "Accuracy": 0.9790144807826334,
+        "Precision": 0.975761562594879,
+        "Recall": 0.982973951164806,
+        "F1-score": 0.9793544782752228,
+        "ROC-AUC": 0.9975412822674057,
+        "Correct": 37928,
+        "Incorrect": 813
+    },
+    {
+        "Model": "CNN",
+        "Accuracy": 0.9827572855630985,
+        "Precision": 0.9826786896938203,
+        "Recall": 0.9832798083295101,
+        "F1-score": 0.9829791571115528,
+        "ROC-AUC": 0.9980814116155801,
+        "Correct": 38073,
+        "Incorrect": 668
+    }
+]

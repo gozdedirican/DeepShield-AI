@@ -1,0 +1,5 @@
+Task,Model,Split,Experiment,Experiment_Date,Train_Size,Test_Size,Accuracy,Precision,Recall,F1-score,ROC-AUC,Correct,Incorrect
+Email classification,TF-IDF + Logistic Regression,Not recorded,Previous experiment,,,,0.9790144807826334,0.975761562594879,0.982973951164806,0.9793544782752228,0.9975412822674057,37928.0,813.0
+Email classification,CNN,Not recorded,Previous experiment,,,,0.9827572855630985,0.9826786896938203,0.9832798083295101,0.9829791571115528,0.9980814116155801,38073.0,668.0
+URL classification,Random Forest,Random,Previous experiment,,,,0.9995539033457249,0.9993703762002204,0.999921253642019,0.9996457390277504,0.9999978196233144,,
+URL classification,Random Forest,Domain-held-out,Previous experiment,,,,0.9989827060020345,0.9990685915774067,0.9994010382004526,0.999234787237582,0.9999172430980288,,

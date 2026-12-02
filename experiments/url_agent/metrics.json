@@ -1,0 +1,39 @@
+{
+    "model": "Random Forest",
+    "dataset": "PhreshPhish",
+    "train_samples": 498255,
+    "test_samples": 168060,
+    "threshold": 0.5,
+    "accuracy": 0.87642508627871,
+    "precision": 0.8860335657397966,
+    "recall": 0.8372786458333333,
+    "f1": 0.8609664332480886,
+    "roc_auc": 0.9555595369257478,
+    "confusion_matrix": [
+        [
+            82989,
+            8271
+        ],
+        [
+            12497,
+            64303
+        ]
+    ],
+    "feature_importance": {
+        "path_length": 0.28965588652988583,
+        "domain_length": 0.22200464087356994,
+        "url_length": 0.12671850848743116,
+        "special_char_count": 0.10326460086188331,
+        "digit_count": 0.07689822277432226,
+        "hyphen_count": 0.05312103739441091,
+        "subdomain_count": 0.02935987369258202,
+        "dot_count": 0.029271181524940564,
+        "query_length": 0.027269770210937436,
+        "has_query": 0.022937344331490514,
+        "suspicious_word_count": 0.014992173063166846,
+        "has_fragment": 0.0018862995003941637,
+        "has_at_symbol": 0.0013489145588257015,
+        "has_ip": 0.0012181903458563337,
+        "has_punycode": 5.335585030319507e-05
+    }
+}

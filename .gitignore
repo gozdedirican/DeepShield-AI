@@ -1,0 +1,30 @@
+# Python environment
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# macOS and notebooks
+.DS_Store
+.ipynb_checkpoints/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Raw and processed datasets
+data/raw/
+data/processed/
+
+# Model binaries - shared separately
+*.joblib
+*.pth
+*.pt
+
+# Data-level experiment outputs
+experiments/fusion/*predictions.csv
+experiments/fusion/url_error*.csv
+experiments/fusion/uncertain_agent_contribution.csv
+experiments/fusion/url_aggregation_comparison.csv
+/01_data_exploration.ipynb

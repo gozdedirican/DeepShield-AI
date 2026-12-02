@@ -1,0 +1,25 @@
+{
+    "experiment": "URL Agent contribution on uncertain emails",
+    "total_uncertain_emails": 2604,
+    "url_changed_decision_count": 228,
+    "url_changed_decision_rate": 0.08755760368663594,
+    "email_only_metrics": {
+        "total_emails": 2604,
+        "review_count": 761,
+        "decision_coverage": 0.7077572964669739,
+        "accuracy_on_decided": 0.870862723819859,
+        "precision": 0.8638253638253638,
+        "recall": 0.8859275053304904,
+        "f1": 0.8747368421052631
+    },
+    "email_plus_url_metrics": {
+        "total_emails": 2604,
+        "review_count": 533,
+        "decision_coverage": 0.7953149001536098,
+        "accuracy_on_decided": 0.8324480927088364,
+        "precision": 0.8017699115044248,
+        "recall": 0.880466472303207,
+        "f1": 0.8392774432607689
+    },
+    "elapsed_seconds": 49.84143304824829
+}

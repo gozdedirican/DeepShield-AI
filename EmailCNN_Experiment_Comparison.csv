@@ -1,0 +1,3 @@
+experiment,model,split_method,train_size,test_size,accuracy,precision,recall,f1_score,roc_auc,date
+CNN_RandomSplit,EmailCNN,Random Split,154963,38741,0.982757,0.982679,0.98328,0.982979,0.998081,2026-11-03
+CNN_GroupSplit_v1,EmailCNN,GroupShuffleSplit,154959,38742,0.9830158484332249,0.9856323297964157,0.981050078326343,0.9833358658765132,0.997959864743785,2026-11-03

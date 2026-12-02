@@ -1,0 +1,26 @@
+{
+    "model": "RandomForestClassifier",
+    "threshold": 0.5,
+    "n_estimators": 200,
+    "max_features": "sqrt",
+    "min_samples_leaf": 2,
+    "class_weight": "balanced",
+    "random_state": 42,
+    "features": [
+        "url_length",
+        "domain_length",
+        "path_length",
+        "query_length",
+        "dot_count",
+        "hyphen_count",
+        "digit_count",
+        "special_char_count",
+        "subdomain_count",
+        "has_ip",
+        "has_punycode",
+        "has_at_symbol",
+        "has_query",
+        "has_fragment",
+        "suspicious_word_count"
+    ]
+}

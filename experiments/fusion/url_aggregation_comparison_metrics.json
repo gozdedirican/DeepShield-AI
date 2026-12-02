@@ -1,0 +1,23 @@
+{
+    "threshold": 0.3114065827838837,
+    "total_emails": 2604,
+    "mean_aggregation": {
+        "review_count": 533,
+        "coverage": 0.7953149001536098,
+        "accuracy_on_decided": 0.8324480927088364,
+        "precision": 0.8017699115044248,
+        "recall": 0.880466472303207,
+        "f1": 0.8392774432607689
+    },
+    "max_aggregation": {
+        "review_count": 533,
+        "coverage": 0.7953149001536098,
+        "accuracy_on_decided": 0.8319652341863834,
+        "precision": 0.8,
+        "recall": 0.8824101068999028,
+        "f1": 0.8391866913123844
+    },
+    "changed_decisions": 5,
+    "url_count_mismatches": 0,
+    "elapsed_seconds": 38.20720100402832
+}

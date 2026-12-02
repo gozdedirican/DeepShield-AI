@@ -1,0 +1,20 @@
+[
+    {
+        "Model": "Random Forest",
+        "Split": "Random",
+        "Accuracy": 0.9995539033457249,
+        "Precision": 0.9993703762002204,
+        "Recall": 0.999921253642019,
+        "F1-score": 0.9996457390277504,
+        "ROC-AUC": 0.9999978196233144
+    },
+    {
+        "Model": "Random Forest",
+        "Split": "Domain-held-out",
+        "Accuracy": 0.9989827060020345,
+        "Precision": 0.9990685915774067,
+        "Recall": 0.9994010382004526,
+        "F1-score": 0.999234787237582,
+        "ROC-AUC": 0.9999172430980288
+    }
+]
